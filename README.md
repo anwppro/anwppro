@@ -28,7 +28,7 @@ I've built WordPress plugins for sports websites since 2018: leagues, fixtures, 
 
 | Product | What it is |
 |---|---|
-| [Post Grid for Elementor](https://wordpress.org/plugins/anwp-post-grid-for-elementor/) | Post grids, carousels and sliders for Elementor. 20,000+ active installs, 4.9/5 from 84 reviews |
+| [Post Grid for Elementor](https://wordpress.org/plugins/anwp-post-grid-for-elementor/) | Post grids, carousels and sliders for Elementor. 10,000+ active installs, 4.9/5 from 84 reviews |
 
 Most WordPress sports plugins expect someone to type in every score. The API Hubs and Football Leagues Premium import the data instead and keep it in custom database tables rather than post meta. Football Leagues Premium refreshes live matches every 60 seconds.
 
